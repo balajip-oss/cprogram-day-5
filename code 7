@@ -1,0 +1,19 @@
+#include <stdio.h>
+int palindrome(int n)
+{
+    int original=n,rev=0;
+    if(n<0) return 0;
+    do {
+        rev=rev*10+n%10;
+        n=n/10;
+    } while(n>0);
+    return original==rev;
+}
+int main()
+{
+    int n;
+    scanf("%d",&n);
+    if(palindrome(n)) printf("Palindrome");
+    else printf("Not Palindrome");
+    return 0;
+}
